@@ -4,12 +4,12 @@ Variables can hold values like `NTString`, `NTInt`, `NTSize`, `NTColor`, `NTBool
 $color = lightgreen
 
 $sizes = {
-  extraSmall = .75rem
-  small = .9rem
-  normal = 1rem
-  medium = 1.25rem
-  big = 2rem
-  extraBig = 3.25rem
+  extraSmall: .75rem
+  small: .9rem
+  normal: 1rem
+  medium: 1.25rem
+  big: 2rem
+  extraBig: 3.25rem
 }
 ```
 
