@@ -56,6 +56,22 @@ for $color in $mainColors:
 - `@endsWith`
 - `@contains`
 
+### @import
+Import partials or any other stylesheets
+```bass
+@import "button.bass"
+```
+
+### @extend
+Similar with SASS `@extend`, no need for introduction
+```bass
+.form-control
+  border-width: 2px
+
+.form-control-dark
+  @extend .form-control
+```
+
 ### @json
 Transforms a `JSON` stream into a stylesheet
 ```bass
