@@ -1,4 +1,4 @@
-### Variable declaration (compile-time)
+## Variable declaration (compile-time)
 Variables can hold values like `NTString`, `NTInt`, `NTSize`, `NTColor`, `NTBool`, `NTFloat`, `NTArray`, `NTObject`
 ```bass
 $color = lightgreen
@@ -13,7 +13,7 @@ $sizes = {
 }
 ```
 
-### Conditional statements
+## Conditional statements
 
 `if`, `elif`, `else` conditionals
 ```bass
@@ -36,7 +36,7 @@ case $color:
     // ...
 ```
 
-### Loops
+## Loops
 ```bass
 $mainColors = [blue, black]
 for $color in $mainColors:
@@ -45,13 +45,33 @@ for $color in $mainColors:
     color: white
 ```
 
-### Magic functions
-todo
+## Magic functions
 
 - `@import`
 - `@extend`
 - `@json`
+- `@yaml`
 - `@mixin`
 - `@startsWith`
 - `@endsWith`
 - `@contains`
+
+### @json
+Transforms a `JSON` stream into a stylesheet
+```bass
+$config = @json "sample.json"
+
+for $color in $config.colors:
+  .btn-{$color}
+    color: $color
+```
+
+### @yaml
+Basically, similar with `@json`
+```bass
+$config = @yaml "sample.yaml"
+
+for $color in $config.colors:
+  .btn-{$color}
+    color: $color
+```
