@@ -44,3 +44,14 @@ for $color in $mainColors:
     background-color: $color
     color: white
 ```
+
+### Magic functions
+todo
+
+- `@import`
+- `@extend`
+- `@json`
+- `@mixin`
+- `@startsWith`
+- `@endsWith`
+- `@contains`
