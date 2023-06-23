@@ -91,3 +91,11 @@ for $color in $config.colors:
   .btn-{$color}
     color: $color
 ```
+
+## Debugging with `echo`
+Similar with `@debug` from SASS, `echo` outputs variable values and other expressions at compile-time.
+```bass
+$colors = [yellow, green, blue]
+for $color in $colors:
+  echo $color // yellow...
+```
