@@ -45,6 +45,28 @@ for $color in $mainColors:
     color: white
 ```
 
+## Functions
+BASS functions are declared using `fn` and require that their parameter and return types
+be annotated. After the types and parameters, an `=` is used to denote the start of the function body.
+This is very similar with what we have in Nim for `proc`, `func` and `method` declarations.
+
+Let's take a look:
+
+```bass
+fn hello(name: string): string =
+  echo $name 
+  return `Hello, ${name}!`
+
+echo hello("Bubble")
+```
+
+**Function overloading?** No problem! You can have multiple functions with the same name but different parameter types and/or return type
+```bass
+fn hello(name: string, number: int): string =
+  return `Bro, this is so cool!`
+```
+
+
 ## Magic functions
 
 - `@import`
@@ -52,9 +74,6 @@ for $color in $mainColors:
 - `@json`
 - `@yaml`
 - `@mixin`
-- `@startsWith`
-- `@endsWith`
-- `@contains`
 
 ### @import
 Import partials or any other stylesheets
