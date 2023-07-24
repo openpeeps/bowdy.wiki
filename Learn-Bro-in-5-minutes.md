@@ -1,5 +1,5 @@
 ## Variable declaration (compile-time)
-Variables can hold values like `NTString`, `NTInt`, `NTSize`, `NTColor`, `NTBool`, `NTFloat`, `NTArray`, `NTObject`
+Variables can hold values like `string`, `int`, `size`, `color`, `bool`, `float`, `array`, `object`
 ```bass
 $color = lightgreen
 
@@ -11,6 +11,11 @@ $sizes = {
   big: 2rem
   extraBig: 3.25rem
 }
+```
+
+```bass
+echo [bisque, darkorchid, deepskyblue] // an anonymous array
+echo {default: 15px} // an anonymous object
 ```
 
 ## Conditional statements
