@@ -17,6 +17,25 @@ $sizes = {
 echo [bisque, darkorchid, deepskyblue] // an anonymous array
 echo {default: 15px} // an anonymous object
 ```
+### Accessors
+Access items in `array` by referring the index number of the item:
+```bass
+$myarr = [bisque, darkorchid, deepskyblue]
+$index = 1
+
+echo $myarr[2] // # deepskyblue
+echo $myarr[$index] // darkorchid
+```
+
+For objects, we'll use the same square brackets, but instead of the index `int` we have `string`-based keys.
+
+```bass
+$myobj = {hello: "world"}
+$key = "hello"
+
+echo $myobj["hello"]  // world
+echo $myobj[$key] // world
+```
 
 ## Conditional statements
 
