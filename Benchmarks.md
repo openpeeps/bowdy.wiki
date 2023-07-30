@@ -1,3 +1,21 @@
+## Memory usage `watch`
+Memory optimization is important, that's why Bro always tries to keep its memory footprint as low as possible.  
+Let's compare the memory usage of `watch` command for `1.572.876` lines of
+```sass
+.btn
+  background: yellow
+```
+
+|    | Bro      | Dart Sass        |
+| -- | -------- | ---------------- |
+| ⏲️ | ==262,1 kB== | 307,9 **MB** | 
+| 💾 | 482,0 **MB** | 658,0 **MB** |
+| 🔄 | yes | no |
+
+⏲️ When idle  
+💾 When saving...  
+🔄 Release Memory back to OS  
+
 
 ## Boot time
 Runs: once
@@ -26,3 +44,7 @@ Summary
     1.32 times faster than 'sassc test.sass test.css --style=compressed'
   131.36 times faster than './dart sass.snapshot test.sass:test.css --no-source-map --style=compressed'
 ```
+
+Versions
+- Bro `0.1.1`
+- Dart Sass `1.58.1`
