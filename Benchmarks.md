@@ -48,3 +48,4 @@ Summary
 Versions
 - Bro `0.1.1`
 - Dart Sass `1.58.1`
+- SassC `3.5`
