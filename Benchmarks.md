@@ -8,8 +8,8 @@ Let's compare the memory usage of `watch` command for `1.572.876` lines of
 
 |    | Bro      | Dart Sass        |
 | -- | -------- | ---------------- |
-| ⏲️ | ==262,1 kB== | 307,9 **MB** | 
-| 💾 | 482,0 **MB** | 658,0 **MB** |
+| ⏲️ | **262,1 kB** | 307,9 MB | 
+| 💾 | 482,0 MB | 658,0 MB |
 | 🔄 | yes | no |
 
 ⏲️ When idle  
