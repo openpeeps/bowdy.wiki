@@ -1,5 +1,14 @@
 ## Variable declaration (compile-time)
-Variables can hold values like `string`, `int`, `size`, `color`, `bool`, `float`, `array`, `object`
+
+Variable types:
+- `string`
+- `int32`, `int`
+- `size`
+- `color` (`rgb` `rgba`, `hsl`, `hsla`)
+- `bool`
+- `float32`, `float`
+- `array`, `object`
+
 ```bass
 $color = lightgreen
 
