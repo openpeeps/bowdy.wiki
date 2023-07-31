@@ -1,3 +1,14 @@
+This page contains all kinds of numbers. When comparing to other implementations, we will use the Hyperfine tool. Otherwise, the internal benchmark tool will be used.
+
+## Hello, World
+
+```bass
+echo "Hello, World!"
+```
+
+Done in `353 microseconds and 138 nanoseconds`
+
+
 ## Memory usage `watch`
 Memory optimization is important, that's why Bro always tries to keep its memory footprint as low as possible.  
 Let's compare the memory usage of `watch` command for `1.572.876` lines of
