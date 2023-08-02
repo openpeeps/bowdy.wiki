@@ -13,7 +13,7 @@ Variable types:
 $color = lightgreen
 
 $sizes = {
-  extraSmall: .75rem
+  extraSmall: .75rem, # comma is optional here
   small: .9rem
   normal: 1rem
   medium: 1.25rem
@@ -24,7 +24,7 @@ $sizes = {
 
 ```bass
 echo [bisque, darkorchid, deepskyblue] // an anonymous array
-echo {default: 15px} // an anonymous object
+echo {default: 15px, secondary: 16px} // an anonymous object
 ```
 ### Accessors
 Access items in `array` by referring the index number of the item:
