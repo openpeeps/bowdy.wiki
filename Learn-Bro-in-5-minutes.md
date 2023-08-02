@@ -46,6 +46,16 @@ echo $myobj["hello"]  // world
 echo $myobj[$key] // world
 ```
 
+## CSS Selectors
+```bass
+.btn-primary
+  background-color: darkblue
+  .btn-icon
+    color: whitesmoke
+  &:hover
+    background-color: lighten(darkblue, 20%)
+```
+
 ## Conditional statements
 
 `if`, `elif`, `else` conditionals
