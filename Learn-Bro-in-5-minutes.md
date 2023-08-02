@@ -13,7 +13,7 @@ Variable types:
 $color = lightgreen
 
 $sizes = {
-  extraSmall: .75rem, # comma is optional here
+  extraSmall: .75rem, // comma is optional here
   small: .9rem
   normal: 1rem
   medium: 1.25rem
