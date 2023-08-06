@@ -1,12 +1,13 @@
-## Variable declaration (compile-time)
-There are 2 types of variables, compile-time variables `$` and CSS variables, `$$`
+## Variable declaration
+There are 2 types of variables: compile-time variables `$` and CSS variables `$$`
 
 ```bass
-$maxWidth = 1024px   // compile-time var
+$max-width = 1024px   // compile-time var
 $$primary = blue     // compiles to `--primary: blue`
 
-$MAXWIDTH = 1024px   // immutable compile-time variable aka constant
-$$PRIMARY = red      // immutable CSS variable `--primary: red`
+// uppercase variable declarations aka constants
+$MAX_WIDTH = 1024px   // immutable compile-time variable
+$$PRIMARY = red       // immutable CSS variable `--primary: red`
 ```
 
 Variable types:
