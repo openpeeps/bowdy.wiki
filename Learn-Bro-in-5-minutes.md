@@ -6,7 +6,7 @@ var max-width = 1024px        // compile-time var
 var primary* = blue           // CSS variable compiles to `--primary: blue`
 
 const MAX_WIDTH = 1024px      // immutable compile-time variable
-const secondary* = red        // immutable CSS variable `--primary: red`
+const secondary* = red        // immutable CSS variable `--secondary: red`
 
 echo $max-width == 1024px
 echo $primary // print blue
