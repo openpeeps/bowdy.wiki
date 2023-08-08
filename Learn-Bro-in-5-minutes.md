@@ -12,7 +12,7 @@ echo $max-width == 1024px
 echo $primary // print blue
 ```
 
-Variable types:
+Variables can contain
 - `string`
 - `int32`, `int`
 - `size`
@@ -22,7 +22,8 @@ Variable types:
 - `array`, `object`
 
 ```bass
-var color = lightgreen
+var c1: color         // typed variable definition
+$c1 = deepskyblue     // assign a color
 
 var sizes = {
   extraSmall: .75rem, // comma is optional here
