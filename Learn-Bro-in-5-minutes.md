@@ -66,6 +66,9 @@ echo $myobj[$key] // world
     color: whitesmoke
   &:hover
     background-color: lighten(darkblue, 20%)
+
+.icon
+  height, width: 24px
 ```
 
 ## Conditional statements
