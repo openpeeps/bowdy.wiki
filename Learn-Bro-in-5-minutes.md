@@ -1,13 +1,15 @@
 ## Variable declaration
-There are 2 types of variables: compile-time variables `$` and CSS variables `$$`
+There are 2 types of variables: compile-time variables and CSS variables 
 
 ```bass
-$max-width = 1024px   // compile-time var
-$$primary = blue     // compiles to `--primary: blue`
+var max-width = 1024px        // compile-time var
+var primary* = blue           // CSS variable compiles to `--primary: blue`
 
-// uppercase variable declarations aka constants
-$MAX_WIDTH = 1024px   // immutable compile-time variable
-$$PRIMARY = red       // immutable CSS variable `--primary: red`
+const MAX_WIDTH = 1024px      // immutable compile-time variable
+const secondary* = red        // immutable CSS variable `--primary: red`
+
+echo $max-width == 1024px
+echo $primary // print blue
 ```
 
 Variable types:
@@ -20,9 +22,9 @@ Variable types:
 - `array`, `object`
 
 ```bass
-$color = lightgreen
+var color = lightgreen
 
-$sizes = {
+var sizes = {
   extraSmall: .75rem, // comma is optional here
   small: .9rem
   normal: 1rem
@@ -39,8 +41,8 @@ echo {default: 15px, secondary: 16px} // an anonymous object
 ### Accessors
 Access items in `array` by referring the index number of the item:
 ```bass
-$myarr = [bisque, darkorchid, deepskyblue]
-$index = 1
+var myarr = [bisque, darkorchid, deepskyblue]
+var index = 1
 
 echo $myarr[2] // # deepskyblue
 echo $myarr[$index] // darkorchid
@@ -49,8 +51,8 @@ echo $myarr[$index] // darkorchid
 For objects, we'll use the same square brackets, but instead of the index `int` we have `string`-based keys.
 
 ```bass
-$myobj = {hello: "world"}
-$key = "hello"
+var myobj = {hello: "world"}
+var key = "hello"
 
 echo $myobj["hello"]  // world
 echo $myobj[$key] // world
@@ -91,7 +93,7 @@ case $color:
 
 ## Loops
 ```bass
-$mainColors = [blue, black]
+const mainColors = [blue, black]
 for $color in $mainColors:
   .btn-{$color}
     background-color: $color
@@ -118,7 +120,6 @@ echo hello("Bubble")
 fn hello(name: string, number: int): string =
   return `Bro, this is so cool!`
 ```
-
 
 ## Magic functions
 
@@ -147,7 +148,7 @@ Similar with SASS `@extend`, no need for introduction
 ### @json
 Transforms a `JSON` stream into a stylesheet
 ```bass
-$config = @json "sample.json"
+const config = @json "sample.json"
 
 for $color in $config.colors:
   .btn-{$color}
@@ -157,7 +158,7 @@ for $color in $config.colors:
 ### @yaml
 Basically, similar with `@json`
 ```bass
-$config = @yaml "sample.yaml"
+const config = @yaml "sample.yaml"
 
 for $color in $config.colors:
   .btn-{$color}
@@ -167,7 +168,14 @@ for $color in $config.colors:
 ## Debugging with `echo`
 Similar with `@debug` from SASS, `echo` outputs variable values and other expressions at compile-time.
 ```bass
-$colors = [yellow, green, blue]
+var colors = [yellow, green, blue]
 for $color in $colors:
   echo $color // yellow...
+```
+
+## CSS Unit testing
+
+```bass
+var someColor = darkblue
+assert $someColor != blue 
 ```
