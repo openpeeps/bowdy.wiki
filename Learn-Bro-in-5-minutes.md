@@ -12,6 +12,7 @@ echo $max-width == 1024px
 echo $primary // print blue
 ```
 
+## Data type
 Variables can contain
 - `string`
 - `int32`, `int`
@@ -20,6 +21,18 @@ Variables can contain
 - `bool`
 - `float32`, `float`
 - `array`, `object`
+
+Working with data types
+```
+var x = 123   // define a int var with implicit value
+$x = "1"      // error -> type mismatch | got string expected int
+
+var y: int    // define a variable with type
+$y = "1"      // error -> type mismatch | got string expected int
+
+const z = 0   // define a constant (immutable variable)
+$z = 1        // error -> cannot assign twice to immutable variable
+```
 
 ```bass
 var c1: color         // typed variable definition
